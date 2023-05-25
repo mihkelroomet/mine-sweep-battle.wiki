@@ -1,5 +1,3 @@
-# Welcome!
-
 This is the repo for Mine Sweep Battle (MSB), a game project created for University of Tartu course Computer Game Development and Design (MTAT.03.263) during fall semester 22/23.
 
 [Download MSB from itch.io](https://mihkelroomet.itch.io/mine-sweep-battle)
